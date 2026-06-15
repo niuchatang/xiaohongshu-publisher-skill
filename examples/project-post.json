@@ -1,0 +1,28 @@
+{
+  "footer": "GitHub: niuchatang/smart-cs-agent",
+  "slides": [
+    {
+      "kicker": "PROJECT",
+      "title": "我做了一个高速出行客服 AI Agent",
+      "body": "不是聊天壳子：能查路线、天气、路况，还能展示地图。",
+      "bullets": ["LangGraph", "FastAPI", "Vue 3", "RAG"],
+      "note": "完整工程样板：后端、前端、地图、数据库、Docker。",
+      "usage_note": "仅供学习研究，商用请先确认授权。",
+      "accent": "#e64048"
+    },
+    {
+      "kicker": "FEATURES",
+      "title": "它能做什么？",
+      "body": "路线规划、沿途天气、高速路况、票价估算、工单登记和转人工。",
+      "bullets": ["路线", "天气", "路况", "客服"],
+      "accent": "#0f7567"
+    },
+    {
+      "kicker": "ARCH",
+      "title": "架构怎么跑？",
+      "body": "FastAPI 接口层，CustomerServiceAgent 调工具，Cognitive + LangGraph 编排 Memory、Planner 和子 Agent。",
+      "bullets": ["规则优先", "可选 LLM", "工具调用", "结构化回复"],
+      "accent": "#465cb4"
+    }
+  ]
+}

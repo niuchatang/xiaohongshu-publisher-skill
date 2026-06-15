@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xiaohongshu Publisher"
+  short_description: "Publish compliant Xiaohongshu project posts"
+  default_prompt: "Use $xiaohongshu-publisher to publish a Xiaohongshu note promoting this GitHub project."
